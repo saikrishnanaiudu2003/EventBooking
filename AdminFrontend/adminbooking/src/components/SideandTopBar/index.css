@@ -1,0 +1,344 @@
+.items-card:hover {
+    background-color: #735DFF;
+    color: white;
+
+    .link-text {
+        color: white;
+    }
+
+    .color-image {
+        display: none;
+    }
+
+    .color-image2 {
+        display: block;
+    }
+
+    border-radius: 4px;
+}
+
+.color-image2 {
+    display: none;
+}
+
+.active-link {
+    background-color: #735DFF;
+    color: white;
+
+    .link-text {
+        color: white;
+    }
+}
+
+.accordion-links {
+    margin-left: 60px;
+    padding-top: 10px;
+    overflow: hidden;
+    max-height: 0;
+    opacity: 0;
+    transform: translateY(-20px);
+    /* Start position slightly off-screen */
+    transition: max-height 0.5s ease-out, opacity 0.5s ease-out, transform 0.5s ease-out;
+}
+
+.accordion-links.open {
+    max-height: 500px;
+    /* Set a large enough value to expand fully */
+    opacity: 1;
+    /* Make it visible */
+    transform: translateY(0);
+}
+
+.accordion-item {
+    margin-top: 15px;
+}
+
+.active-link-items {
+    color: #735DFF;
+    font-size: 10px;
+    font-weight: bold;
+    border-left: 5px solid #735DFF;
+    padding: 4px;
+}
+
+.link-text-item {
+    text-decoration: none;
+    color: #61748F;
+    font-size: 17px;
+}
+.nav-head-text{
+    font-size: 20px;
+}
+.top-bar{
+    display: flex;
+    align-items: center;
+    
+}
+.text-posistion{
+    display: flex;
+    align-items: center;
+  
+}
+.end-card-text{
+    position: absolute;
+    left: 1300%;
+    display: flex;
+    align-items: center;
+    gap: 20px;
+}
+.search-input{
+    width: 150px;
+    border: none;
+    outline: none;
+    border-radius: 5px;
+    background-color: #EBF7FA;
+    color: black;
+    height: 30px;
+    padding-left: 10px;
+}
+
+.profile-image{
+    height: 28px;
+    width: 28px;
+    border-radius: 50%;
+    background-color: #FAC585;
+}
+.flex-icons--items{
+    display: flex;
+    align-items: center;
+    gap: 10px;
+}
+.icon-email{
+    height: 24px;
+    width: 24px;
+}
+
+
+
+
+
+@media (min-width: 1920px) {
+    .main-side-bar {
+        width: 240px;
+        height: 100vh;
+        background-color: white;
+        position: fixed;
+        left: 0;
+        top: 0;
+        z-index: 1;
+    }
+
+    .image-card {
+        display: flex;
+        justify-content: center;
+        align-items: center;
+        border-bottom: 1px solid #EBF7FA;
+        height: 70px;
+    }
+
+    .side-items-card {
+        display: flex;
+        justify-content: center;
+        align-items: center;
+        margin-top: 50px;
+    }
+
+    .items-card {
+        width: 207px;
+        height: 41px;
+        display: flex;
+        align-items: center;
+        gap: 10px;
+        justify-content: space-between;
+        cursor: pointer;
+        padding: 10px;
+    }
+
+    .icon-image {
+        height: 25px;
+        width: 25px;
+    }
+
+    .flex-items-nav {
+        display: flex;
+        align-items: center;
+        gap: 30px;
+    }
+
+    .link-text {
+        font-size: 20px;
+        text-decoration: none;
+        color: black;
+    }
+
+    .top-bar {
+        width: 100%;
+        height: 70px;
+        background-color: white;
+        position: fixed;
+        left: 0;
+        top: 0;
+        z-index: 0;
+    }
+    .text-posistion{
+        position: relative;
+        left: 15%;
+    }
+    .end-card-text{
+        position: absolute;
+        left: 1300%;
+    }
+}
+
+
+@media (min-width: 1440px) and (max-width: 1919px) {
+    .main-side-bar {
+        width: 240px;
+        height: 100vh;
+        background-color: white;
+        position: fixed;
+        left: 0;
+        top: 0;
+        z-index: 1;
+    }
+
+    .top-bar {
+        width: 100%;
+        height: 70px;
+        background-color: white;
+        position: fixed;
+        left: 0;
+        top: 0;
+        z-index: 0;
+    }
+    .text-posistion{
+        position: relative;
+        left: 20%;
+    }
+    .end-card-text{
+        position: absolute;
+        left: 800%;
+    }
+
+    .image-card {
+        display: flex;
+        justify-content: center;
+        align-items: center;
+        height: 70px;
+        border-bottom: 1px solid #EBF7FA;
+    }
+
+    .side-items-card {
+        display: flex;
+        justify-content: center;
+        align-items: center;
+        margin-top: 50px;
+    }
+
+    .items-card {
+        width: 207px;
+        height: 41px;
+        display: flex;
+        align-items: center;
+        gap: 10px;
+        justify-content: space-between;
+        cursor: pointer;
+    }
+
+    .icon-image {
+        height: 25px;
+        width: 25px;
+    }
+
+    .flex-items-nav {
+        display: flex;
+        align-items: center;
+        gap: 30px;
+    }
+
+    .link-text {
+        font-size: 20px;
+        text-decoration: none;
+        color: black;
+    }
+}
+
+
+@media (min-width: 1024px) and (max-width: 1439px) {
+
+    .main-side-bar {
+        width: 300px;
+        height: 100vh;
+        position: fixed;
+        background-color: white;
+
+        left: 0;
+        top: 0;
+        z-index: 1
+    }
+
+    .top-bar {
+        width: 100%;
+        height: 70px;
+        background-color: white;
+        position: fixed;
+        left: 0;
+        top: 0;
+        z-index: 0;
+    }
+    .text-posistion{
+        position: relative;
+        left: 35%;
+    }
+    .end-card-text{
+        position: absolute;
+        left: 300%;
+    }
+
+
+    .image-card {
+        display: flex;
+        justify-content: center;
+        align-items: center;
+        border-bottom: 1px solid #EBF7FA;
+    }
+
+    .side-items-card {
+        display: flex;
+        justify-content: center;
+        align-items: center;
+        margin-top: 50px;
+    }
+
+    .items-card {
+        width: 207px;
+        height: 41px;
+        display: flex;
+        align-items: center;
+        gap: 10px;
+        justify-content: space-between;
+        cursor: pointer;
+    }
+
+    .icon-image {
+        height: 25px;
+        width: 25px;
+    }
+
+    .flex-items-nav {
+        display: flex;
+        align-items: center;
+        gap: 30px;
+    }
+
+    .link-text {
+        font-size: 20px;
+        text-decoration: none;
+        color: black;
+    }
+}
+
+
+@media (min-width: 768px) and (max-width: 1023px) {}
+
+@media (max-width: 767px) {}

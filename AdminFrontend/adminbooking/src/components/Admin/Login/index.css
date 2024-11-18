@@ -1,0 +1,241 @@
+.login-container{
+    background-color: #F9F9F9;
+    height: 100vh;
+    width: 100vw;
+}
+.social-card-flex{
+    display: flex;
+    gap: 10px;
+}
+
+
+.main-welocome-head{
+    font-size: 30px;
+    color: #0E8A74;
+}
+.main-welocome-para{
+    font-size: 18px;
+    color: #3D4465;
+}
+
+.input-fields{
+    width: 540px;
+    height: 56px;
+    background-color: white;
+    border: 1px solid #E6E6E6;
+    border-radius: 8px;
+    padding-left: 10px;
+    margin-top: 10px;
+    margin-bottom: 10px;
+    
+}
+.sign-in-button {
+    background-color: #0E8A74;
+    width: 540px;
+    height: 50px;
+    color: white;
+    border: none;
+    border-radius: 8px;
+    outline: none;
+    margin-top: 30px;
+    margin-left: 5px;
+    cursor: pointer;
+    text-align: center;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    position: relative; /* Ensure that elements inside the button are positioned correctly */
+}
+.input-fields:focus {
+    outline: 1px solid #0E8A74; /* Customize width and color */
+}
+
+
+.loader {
+    border: 4px solid #f3f3f3; /* Light grey */
+    border-top: 4px solid #fff; /* White to match button text */
+    border-radius: 50%;
+    width: 20px;
+    height: 20px;
+    animation: spin 1s linear infinite;
+}
+
+@keyframes spin {
+    0% { transform: rotate(0deg); }
+    100% { transform: rotate(360deg); }
+}
+
+@media (min-width: 1920px) {
+    .left-card{
+        background-color: #4B8067;
+        height: 100vh;
+        width: 580px;
+    }
+    .logo-card{
+        padding: 30px;
+    }
+    .social-card-images{
+   
+        height: 40px;
+        width: 40px;
+        display: flex;
+        justify-content: center;
+        align-items: center;
+        border-radius: 50%;
+        border: 1px solid white;
+        
+    }
+    .main-text-left-card{
+        display: flex;
+        align-items: center;
+        justify-content: center;
+        margin-top: 250px;
+        margin-left: 20px;
+        color: #FFFFFF;
+    }
+    .main-para-text{
+        width: 468px;
+    }
+    .flex-two-containers{
+        display: flex;
+    }
+    .right-flex-container{
+        display: flex;
+        justify-content: center;
+        align-items: center;
+        width: 1340px;
+       
+    }
+}
+
+
+@media (min-width: 1440px) and (max-width: 1919px) {
+    .left-card{
+        background-color: #4B8067;
+        height: 100vh;
+        width: 580px;
+    }
+    .logo-card{
+        padding: 30px;
+    }
+    .social-card-images{
+        height: 40px;
+        width: 40px;
+        display: flex;
+        justify-content: center;
+        align-items: center;
+        border-radius: 50%;
+        border: 1px solid white;
+       
+    }
+    .main-text-left-card{
+        display: flex;
+        align-items: center;
+        justify-content: center;
+        margin-top: 350px;
+        margin-left: 20px;
+        color: #FFFFFF;
+
+    }
+    .main-para-text{
+        width: 468px;
+    }
+    .flex-two-containers{
+        display: flex;
+    }
+    .right-flex-container{
+        display: flex;
+        justify-content: center;
+        align-items: center;
+        width: 860px;
+    }
+  }
+
+
+  @media (min-width: 1024px) and (max-width: 1439px) {
+  
+    .left-card{
+        background-color: #4B8067;
+        height: 100vh;
+        width: 470px;
+    }
+    .logo-card{
+        padding: 30px;
+    }
+    .social-card-images{
+        height: 40px;
+        width: 40px;
+        display: flex;
+        justify-content: center;
+        align-items: center;
+        border-radius: 50%;
+        border: 1px solid white;
+       
+    }
+    .main-text-left-card{
+        display: flex;
+        align-items: center;
+        justify-content: center;
+        margin-top: 250px;
+        margin-left: 20px;
+        color: #FFFFFF;
+
+    }
+    .main-para-text{
+        width: 438px;
+    }
+    .flex-two-containers{
+        display: flex;
+    }
+    .right-flex-container{
+        display: flex;
+        justify-content: center;
+       align-items: center;
+    }
+  }
+  
+ 
+  @media (min-width: 768px) and (max-width: 1023px) {
+    .left-card{
+        background-color: #4B8067;
+        height: 439px;
+        width: 100vw;
+    }
+    .logo-card{
+        padding: 30px;
+    }
+    .social-card-images{
+        height: 40px;
+        width: 40px;
+        display: flex;
+        justify-content: center;
+        align-items: center;
+        border-radius: 50%;
+        border: 1px solid white;
+        color: #FFFFFF;
+       
+    }
+    
+  }
+
+  @media (max-width: 767px) {
+    .left-card{
+        background-color: #4B8067;
+        height: 439px;
+        width: 100vw;
+    }
+    .logo-card{
+        padding: 30px;
+    }
+    .social-card-images{
+        height: 40px;
+        width: 40px;
+        display: flex;
+        justify-content: center;
+        align-items: center;
+        border-radius: 50%;
+        border: 1px solid white;
+        color: #FFFFFF;
+       
+    }
+  }

@@ -1,0 +1,8 @@
+/* General app layout */
+.app-container {
+    display: flex;
+    flex-direction: row;
+    height: 100vh;
+   
+    background-color: #F5F6FA;
+  }

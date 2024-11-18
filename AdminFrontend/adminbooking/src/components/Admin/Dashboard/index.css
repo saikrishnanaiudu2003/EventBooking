@@ -1,0 +1,81 @@
+.dashboard-head{
+    font-size: 20px;
+}
+.line-text{
+    line-height: 20%;
+}
+.para-text{
+    padding-left: 2px;
+    font-size: 15px;
+    color: gray;
+}
+
+@media (min-width: 1920px){
+    .main-dashboard{
+        position: relative;
+        margin-left: 270px !important;
+        top: 10%;
+    }
+    .first-all-stats-card{
+        width: 1242px;
+        height: 611px;
+        margin-top: 30px;
+    }
+    .first-card{
+        width: 286px;
+        height: 132px;
+        box-shadow: rgba(0, 0, 0, 0.1) 0px 0px 5px 0px, rgba(0, 0, 0, 0.1) 0px 0px 1px 0px;
+        border-radius: 4px;
+        background-color: white;
+    }
+    .flex-card-stats{
+        display: flex;
+        gap: 10px;
+    }
+}
+
+
+@media (min-width: 1440px) and (max-width: 1919px){
+    .main-dashboard{
+        position: relative;
+        left: 90%;
+        top: 10%;
+    }
+    .first-card{
+        width: 286px;
+        height: 132px;
+        box-shadow: rgba(0, 0, 0, 0.1) 0px 0px 5px 0px, rgba(0, 0, 0, 0.1) 0px 0px 1px 0px;
+        border-radius: 4px;
+        background-color: white;
+
+    }
+    .flex-card-stats{
+        display: flex;
+        gap: 10px;
+    }
+}
+
+@media (min-width: 1024px) and (max-width: 1439px){
+    .main-dashboard{
+        position: relative;
+        left: 120%;
+        top: 10%;
+    }
+    .first-card{
+        width: 286px;
+        height: 132px;
+        box-shadow: rgba(0, 0, 0, 0.1) 0px 0px 5px 0px, rgba(0, 0, 0, 0.1) 0px 0px 1px 0px;
+        border-radius: 4px;
+        background-color: white;
+
+    }
+    .flex-card-stats{
+        display: flex;
+        gap: 10px;
+    }
+ 
+}
+
+@media (min-width: 768px) and (max-width: 1023px) {}
+
+@media (max-width: 767px) {}
