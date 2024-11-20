@@ -1,6 +1,8 @@
 from app.common.utili import *
 from app.Routes.Admin.adminroutes import adminrouter
 from app.FrontendAPIS.Users.users import usersRouting
+from app.FrontendAPIS.EventPartners.partners import partnersRoute
+from app.FrontendAPIS.EventPartners.partnerkyc_details import parrtnerKycDetails
 
 
 
@@ -25,6 +27,8 @@ async def root():
 
 app.include_router(adminrouter,prefix='/admin')
 app.include_router(usersRouting,prefix='/user')
+app.include_router(partnersRoute,prefix='/partner')
+app.include_router(parrtnerKycDetails,prefix="/partner")
 
 # Include your routers if necessary
 # from app.routers import user, admin, event

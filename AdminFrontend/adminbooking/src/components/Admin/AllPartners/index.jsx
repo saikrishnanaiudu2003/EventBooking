@@ -11,7 +11,6 @@ import {
   Skeleton,
   Paper,
   TablePagination,
-  TextField, // Importing TextField component for search input
 } from "@mui/material";
 import "./index.css";
 
@@ -52,7 +51,7 @@ const AllPartners = () => {
         { id: 21, partnerName: "Emily Brown", businessName: "Elegant Events", location: "Phoenix", email: "emily.brown@example.com", joinDate: "2023-09-18", kycStatus: "Approved" },
       ]);
       setLoading(false); // Simulate loading complete after 2 seconds
-    }, 2000);
+    },1000);
   }, []);
 
   // Filter partners based on search term
@@ -131,8 +130,7 @@ console.log("Number of approved users:", approvedCount);
    <div className="table-header-card"> 
    <input type="text"
         label="Search"
-        variant="outlined"
-        fullWidth
+      
         value={searchTerm}
         onChange={(e) => setSearchTerm(e.target.value)}
         className="search-card"

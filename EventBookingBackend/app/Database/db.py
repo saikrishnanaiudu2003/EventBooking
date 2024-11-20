@@ -14,10 +14,10 @@ otp=db['otp_checks']
 user=db['users']
 
 
-admin_collection=admin_db['Admins']
-event_collection=event_db['Events']
-event_partner_collection=event_partner_db["EventPartners"]  
-otp_collections=otp["otp_checks"]  
-user_collection=user["users"]
+admin_collection=admin_db
+event_collection=event_db
+event_partner_collection=event_partner_db
+otp_collections=otp
+user_collection=user
 
 

@@ -1,7 +1,7 @@
 from fastapi import FastAPI
 import jwt
 from datetime import datetime, timedelta
-from fastapi import HTTPException, Depends,APIRouter,status
+from fastapi import HTTPException, Depends,APIRouter,status,Request
 from fastapi.security import OAuth2PasswordBearer
 from passlib.context import CryptContext
 import os
@@ -62,6 +62,10 @@ async def send_otp(mobile_number: str, otp_code: str):
 
 
 pwd_context = CryptContext(schemes=['bcrypt'],deprecated='auto')
+
+def validate_phone_number(phone_number):
+    """Utility to validate a phone number."""
+    return phone_number.isdigit() and len(phone_number) == 10
 
 #Hasing Password
 def hashed_password(password:str) -> str:
